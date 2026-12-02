@@ -1,0 +1,13 @@
+{
+  "name": "jest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "set NODE_OPTIONS=--experimental-vm-modules&& npx jest --runInBand"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
